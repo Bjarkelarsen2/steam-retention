@@ -1,0 +1,176 @@
+{
+  "model_name": "LightGBM + tekst",
+  "design": {
+    "design": "single_snapshot",
+    "inactive_days": 60,
+    "min_post_hours": 2.0,
+    "min_age_days": 74,
+    "dropped_too_recent": 0,
+    "n": 33169,
+    "churn_rate": 0.1425728843196961,
+    "features": [
+      "voted_up",
+      "playtime_at_review_log",
+      "num_reviews_log",
+      "steam_purchase",
+      "received_for_free",
+      "written_during_early_access",
+      "review_len_log",
+      "n_exclaim",
+      "caps_ratio",
+      "sensitive",
+      "n_aspects",
+      "game_neg_share_30d",
+      "asp_bugs_crashes",
+      "asp_performance",
+      "asp_servers",
+      "asp_cheaters",
+      "asp_matchmaking_balance",
+      "asp_monetization",
+      "asp_content",
+      "asp_updates",
+      "asp_community",
+      "asp_price_value"
+    ]
+  },
+  "n": {
+    "train": 19901,
+    "calib": 6634,
+    "test": 6634
+  },
+  "churn_rate": {
+    "train": 0.1462238078488518,
+    "test": 0.1412420862224902
+  },
+  "test_metrics": {
+    "LR (baseline)": {
+      "auc": 0.7470027195125447,
+      "pr_auc": 0.39540614353917136,
+      "brier": 0.1034584609502005,
+      "log_loss": 0.35047132637572587
+    },
+    "LightGBM + tekst": {
+      "auc": 0.7756636316854214,
+      "pr_auc": 0.4323705792941442,
+      "brier": 0.09861092581375205,
+      "log_loss": 0.33496828168271386
+    }
+  },
+  "calibration": {
+    "LR (baseline)": {
+      "pred": [
+        0.03028776721991901,
+        0.0541512943850309,
+        0.0701531308889721,
+        0.09302685200139163,
+        0.10732870020158751,
+        0.12128524010624328,
+        0.15825580074100443,
+        0.23755114614908052,
+        0.5180088283365812
+      ],
+      "obs": [
+        0.04285714285714286,
+        0.06020408163265306,
+        0.07135470527404343,
+        0.08145766345123258,
+        0.13003095975232198,
+        0.12716763005780346,
+        0.15766423357664233,
+        0.27892030848329047,
+        0.555045871559633
+      ],
+      "n": [
+        840,
+        980,
+        967,
+        933,
+        323,
+        692,
+        685,
+        778,
+        436
+      ]
+    },
+    "LightGBM + tekst": {
+      "pred": [
+        0.027982291597968105,
+        0.05310595909574603,
+        0.08223062381852551,
+        0.11804109381212789,
+        0.14195732020353827,
+        0.20988787062659864,
+        0.22528909338702788,
+        0.499672210280382
+      ],
+      "obs": [
+        0.03417533432392273,
+        0.04232505643340858,
+        0.09124087591240876,
+        0.10801393728222997,
+        0.16093366093366093,
+        0.19029850746268656,
+        0.2981651376146789,
+        0.5240963855421686
+      ],
+      "n": [
+        673,
+        1772,
+        1096,
+        861,
+        814,
+        536,
+        218,
+        664
+      ]
+    }
+  },
+  "importance": {
+    "playtime_at_review_log": 0.4467,
+    "voted_up": 0.2521,
+    "text_risk": 0.2179,
+    "num_reviews_log": 0.2089,
+    "game_neg_share_30d": 0.2037,
+    "review_len_log": 0.0686,
+    "caps_ratio": 0.044,
+    "n_aspects": 0.0052,
+    "sensitive": 0.0026,
+    "n_exclaim": 0.0013,
+    "steam_purchase": 0.0012,
+    "asp_performance": 0.0012,
+    "asp_cheaters": 0.0011,
+    "asp_bugs_crashes": 0.0007,
+    "asp_content": 0.0007,
+    "asp_community": 0.0005,
+    "received_for_free": 0.0001,
+    "written_during_early_access": 0.0,
+    "asp_servers": 0.0,
+    "asp_matchmaking_balance": 0.0,
+    "asp_monetization": 0.0,
+    "asp_updates": 0.0,
+    "asp_price_value": 0.0
+  },
+  "default_cost": {
+    "V": 150.0,
+    "gamma": 0.1,
+    "c": 5.0,
+    "d": 2.0
+  },
+  "max_profit_default": {
+    "LR (baseline)": [
+      1156.0,
+      0.0589388001205909
+    ],
+    "LightGBM + tekst": [
+      1613.0,
+      0.0655712993668978
+    ]
+  },
+  "dev_response": {
+    "n_responded": 66,
+    "n_negative": 8293,
+    "churn_no_response": 0.2471131639722864,
+    "churn_response": 0.3333333333333333,
+    "diff_adjusted_playtime_quartiles": -0.043398759080346176
+  }
+}

@@ -1,14 +1,10 @@
 {
-  "_note": "Officiel status pr. spil. Kun det der står her må LLM'en nævne som kendte problemer. Nøgle = appid. 'aspect' matcher aspektnavnene i src/aspects.py. Demo-indhold - erstat med jeres egne spil.",
+  "_note": "Officiel status pr. spil. Kun det der står her må LLM'en nævne som kendte problemer. Nøgle = appid. 'aspect' matcher aspektnavnene i src/aspects.py. Format pr. element: {\"aspect\": \"servers\", \"topic\": \"...\", \"status\": \"...\"}. Udfyld kun med officielt bekræftede problemer (patch notes, udviklerens nyheder).",
   "support_channel": "our support page (help.example.com)",
-  "900001": [
-    {"aspect": "servers", "topic": "Server disconnects", "status": "the team has identified the cause of the EU disconnects and is testing a fix on the public test server."},
-    {"aspect": "cheaters", "topic": "Cheating in ranked", "status": "a new anti-cheat layer is being rolled out in stages, and reports are reviewed daily."}
-  ],
-  "900002": [
-    {"aspect": "performance", "topic": "Performance drops", "status": "the team is investigating frame drops on large maps and has asked players for system reports."}
-  ],
-  "900004": [
-    {"aspect": "monetization", "topic": "Battle pass pricing", "status": "the team is reviewing battle pass progression speed based on player feedback."}
-  ]
+  "252490": [],
+  "230410": [],
+  "1172470": [],
+  "381210": [],
+  "359550": [],
+  "238960": []
 }
